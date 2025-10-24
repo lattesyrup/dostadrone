@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ДОСТАДРОН</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>ДОСТАДРОН</h1>
+        </header>
+
+        <main class="main-content">
+            <div class="left-column">
+                <section class="dropdown-section">
+                    <h2>Выбор дрона</h2>
+                    <div class="dropdown-container">
+                        <select id="drone-select" class="drone-select">
+                            <option value="">-- Выберите дрон --</option>
+                        </select>
+                        <div class="selected-drone-info">
+                            <div id="selected-drone-details">
+                                <p><strong>Статус:</strong> <span id="drone-status">-</span></p>
+                                <p><strong>Грузоподъемность:</strong> <span id="drone-capacity">-</span></p>
+                                <p><strong>Батарея:</strong> <span id="drone-battery">-</span></p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <div class="right-column">
+                <section class="map-section">
+                    <h2>Карта Яндекс</h2>
+                    <div id="map"></div>
+                </section>
+            </div>
+        </main>
+
+        <div id="table-container"></div>
+    </div>
+
+    <script src="https://api-maps.yandex.ru/2.1/?apikey=8d1c3500-05ce-4c62-8f13-f1c4051ff2ff&lang=ru_RU" type="text/javascript"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.3.0/papaparse.min.js"></script>
+    <script src="JavaScript/data.js"></script>
+    <script src="JavaScript/map.js"></script>
+    <script src="JavaScript/script.js"></script>
+    <script src="JavaScript/table.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+C:\Users\user\Documents\hackaton\bin\Debug\net9.0\hackaton.exe
+C:\Users\user\Documents\hackaton\bin\Debug\net9.0\hackaton.deps.json
+C:\Users\user\Documents\hackaton\bin\Debug\net9.0\hackaton.runtimeconfig.json
+C:\Users\user\Documents\hackaton\bin\Debug\net9.0\hackaton.dll
+C:\Users\user\Documents\hackaton\bin\Debug\net9.0\hackaton.pdb
+C:\Users\user\Documents\hackaton\obj\Debug\net9.0\hackaton.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Documents\hackaton\obj\Debug\net9.0\hackaton.AssemblyInfoInputs.cache
+C:\Users\user\Documents\hackaton\obj\Debug\net9.0\hackaton.AssemblyInfo.cs
+C:\Users\user\Documents\hackaton\obj\Debug\net9.0\hackaton.csproj.CoreCompileInputs.cache
+C:\Users\user\Documents\hackaton\obj\Debug\net9.0\hackaton.dll
+C:\Users\user\Documents\hackaton\obj\Debug\net9.0\refint\hackaton.dll
+C:\Users\user\Documents\hackaton\obj\Debug\net9.0\hackaton.pdb
+C:\Users\user\Documents\hackaton\obj\Debug\net9.0\hackaton.genruntimeconfig.cache
+C:\Users\user\Documents\hackaton\obj\Debug\net9.0\ref\hackaton.dll
